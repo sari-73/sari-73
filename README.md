@@ -9,7 +9,7 @@
 
 ## About me
 
-I am a third-year Computer Science student interested in turning ideas into reliable software. My current foundation includes **C#**, **Java**, **C++**, **HTML**, and **CSS**, alongside Git-based workflows and front-end development.
+I am a four-year Computer Science student interested in turning ideas into reliable software. My current foundation includes **C#**, **Java**, **C++**, **HTML**, and **CSS**, alongside Git-based workflows and front-end development.
 
 I care about readable code, thoughtful UX, and projects that can be explained clearly—not just demos that look good in a screenshot. This profile is being organized as a focused portfolio of original projects and learning work.
 
